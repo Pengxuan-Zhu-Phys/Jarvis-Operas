@@ -3,8 +3,7 @@
 Release history of `Jarvis-Operas` (CLI `jopera`). User guides and API reference
 are available in [Jarvis-Books](https://github.com/Pengxuan-Zhu-Phys/Jarvis-Books/blob/main/Docs/Jarvis-Operas/README.md).
 
-## Unreleased
-
+## 1.6.1 — 2026-12-13
 ### Fixed
 
 - Render `jopera -h` on Typer 0.29. That release renamed metavar styles and
