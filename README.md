@@ -442,28 +442,6 @@ registry.info("stat.chi2_cov")
 
 `registry.info(...)` returns metadata, signature, docstring summary, backend support fields, and async flag.
 
-## Releases
-
-`jorel` is a maintainer-local script, excluded from Git and distribution archives.
-
-Record the release changes under `Unreleased` in `CHANGELOG.md`. Use the next
-version number (shown here as `1.6.0`):
-
-```bash
-./jorel 1.6.0 --dry
-./jorel 1.6.0
-```
-
-`--dry` performs read-only source and release-note checks. The normal command
-requires a clean Git checkout, builds and checks the wheel and sdist, runs the
-release tests, uploads to PyPI, refreshes this checkout with
-`python3 -m pip install -e .`, and verifies the installed version. Only then
-does it commit the version, push the `vX.Y.Z` tag, and create a GitHub release
-from the changelog. Configure Twine and `gh` authentication before publishing.
-PyPI versions cannot be overwritten.
-
-Release changes are recorded in [CHANGELOG.md](CHANGELOG.md).
-
 ## Workspace clean
 
 Clean local cache/build artifacts:
