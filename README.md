@@ -7,14 +7,12 @@ Jarvis-Operas is a standalone operator layer for registering, loading, and calli
 - Native async entrypoint for Jarvis-HEP style execution (`await registry.acall(...)`)
 - Stable `"<namespace>.<name>"` naming for references from Jarvis-HEP/Jarvis-PLOT YAML
 
-Documentation lives in [Jarvis-Books](https://github.com/Pengxuan-Zhu-Phys/Jarvis-Books/blob/main/Docs/Jarvis-Operas/README.md):
+Documentation:
 
-- [User guide](https://github.com/Pengxuan-Zhu-Phys/Jarvis-Books/blob/main/Docs/Jarvis-Operas/user-guide/README.md)
-- [Unit contract v1.0](https://github.com/Pengxuan-Zhu-Phys/Jarvis-Books/blob/main/Docs/Jarvis-Operas/user-guide/unit_contract.md)
-- [Built-in function units](https://github.com/Pengxuan-Zhu-Phys/Jarvis-Books/blob/main/Docs/Jarvis-Operas/user-guide/builtin_units.md)
-- [Unit contract JSON Schema](https://github.com/Pengxuan-Zhu-Phys/Jarvis-Books/blob/main/Docs/Jarvis-Operas/user-guide/unit_contract_schema.json)
-- [Function reference](https://github.com/Pengxuan-Zhu-Phys/Jarvis-Books/blob/main/Docs/Jarvis-Operas/functions/index.md)
-- [Legacy 1.2.x migration notes](https://github.com/Pengxuan-Zhu-Phys/Jarvis-Books/blob/main/Docs/Jarvis-Operas/user-guide/archive/migration-1.2.md)
+- [Use the Jarvis-Operas registry](https://pengxuan-zhu-phys.github.io/Jarvis-Docs/package/jarvis-operas/)
+- [Function catalog](https://pengxuan-zhu-phys.github.io/Jarvis-Docs/package/functions/)
+- [Units](https://pengxuan-zhu-phys.github.io/Jarvis-Docs/package/units/)
+- [Operas in the task card](https://pengxuan-zhu-phys.github.io/Jarvis-Docs/core/operas/)
 - [Changelog](CHANGELOG.md)
 
 ## Install
@@ -95,10 +93,9 @@ assert result.values[""] == 91187.6
 ```
 
 Use `jopera call pdg.mZ --output-units '{"":"MeV"}' --json` from the CLI.
-The [unit guide](https://github.com/Pengxuan-Zhu-Phys/Jarvis-Books/blob/main/Docs/Jarvis-Operas/user-guide/unit_contract.md) includes the metadata schema,
-strict source validation, TeV → GeV input, and pb → fb output examples. The
-[JSON Schema](https://github.com/Pengxuan-Zhu-Phys/Jarvis-Books/blob/main/Docs/Jarvis-Operas/user-guide/unit_contract_schema.json) describes declaration
-structure; registered unit symbols and callable parameters are validated by JO.
+The [unit guide](https://pengxuan-zhu-phys.github.io/Jarvis-Docs/package/units/) explains unit declarations, the strict
+policy and conversions. JO validates registered unit symbols and callable
+parameters.
 HEP YAML unit fields and its executor bridge remain downstream work.
 
 ```python
@@ -285,8 +282,7 @@ Prepare registrations and fixed unit plans during host initialization, then
 reuse them during execution. Direct implementation calls bypass unit validation;
 downstream integrations must use these public entry points. JO provides
 declarations, registration, and dispatch; hosts own sample objects, YAML parsing,
-and observable storage. The [user guide](https://github.com/Pengxuan-Zhu-Phys/Jarvis-Books/blob/main/Docs/Jarvis-Operas/user-guide/README.md) links to current
-unit execution examples and archived migration notes.
+and observable storage. See [Units](https://pengxuan-zhu-phys.github.io/Jarvis-Docs/package/units/) for examples.
 
 ## Function documentation generation
 
@@ -297,8 +293,7 @@ python scripts/generate_function_docs.py --out docs/functions
 ```
 
 Generated artifacts are local outputs under the ignored `docs/` directory. The
-published copy is the [function reference](https://github.com/Pengxuan-Zhu-Phys/Jarvis-Books/blob/main/Docs/Jarvis-Operas/functions/index.md) in
-Jarvis-Books.
+online [function catalog](https://pengxuan-zhu-phys.github.io/Jarvis-Docs/package/functions/) describes the built-in functions.
 
 
 - `docs/functions/index.md`
