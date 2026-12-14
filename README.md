@@ -96,7 +96,8 @@ Use `jopera call pdg.mZ --output-units '{"":"MeV"}' --json` from the CLI.
 The [unit guide](https://pengxuan-zhu-phys.github.io/Jarvis-Docs/package/units/) explains unit declarations, the strict
 policy and conversions. JO validates registered unit symbols and callable
 parameters.
-HEP YAML unit fields and its executor bridge remain downstream work.
+Jarvis-HEP task cards use the same contracts through the `unit` keys of an Opera
+module.
 
 ```python
 from jarvis_operas import get_global_operas_registry, get_global_operas

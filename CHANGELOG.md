@@ -1,7 +1,7 @@
 # Changelog
 
-Release history of `Jarvis-Operas` (CLI `jopera`). User guides and API reference
-are available in [Jarvis-Books](https://github.com/Pengxuan-Zhu-Phys/Jarvis-Books/blob/main/Docs/Jarvis-Operas/README.md).
+Release history of `Jarvis-Operas` (CLI `jopera`). User guides are
+available in the [online documentation](https://pengxuan-zhu-phys.github.io/Jarvis-Docs/package/jarvis-operas/).
 
 ## 1.6.1 — 2026-12-13
 ### Fixed
@@ -110,8 +110,8 @@ are available in [Jarvis-Books](https://github.com/Pengxuan-Zhu-Phys/Jarvis-Book
 
 ### Documentation
 
-- Find the user guide, unit contract JSON Schema, function reference and HTs
-  notes in [Jarvis-Books](https://github.com/Pengxuan-Zhu-Phys/Jarvis-Books/blob/main/Docs/Jarvis-Operas/README.md).
+- Find the user guide, unit guide and function catalog in the
+  [online documentation](https://pengxuan-zhu-phys.github.io/Jarvis-Docs/package/jarvis-operas/).
 - Correct outdated CLI examples and curve namespace references in the README.
 
 ## 1.5.0 — 2026-10-13
@@ -133,7 +133,7 @@ This release adds explicit unit handling and canonical unit declarations for
   `validate_unit_contract`, `unit_catalog`, `conversion_factor` and `convert_value`.
 - Convert between 37 registered unit symbols. The catalog covers energy, mass,
   width, cross section, area, length, angle, dimensionless values and CMB
-  temperature squared. See the [unit guide and declaration schema](https://github.com/Pengxuan-Zhu-Phys/Jarvis-Books/blob/main/Docs/Jarvis-Operas/user-guide/unit_contract.md)
+  temperature squared. See the [unit guide](https://pengxuan-zhu-phys.github.io/Jarvis-Docs/package/units/)
   for supported symbols, aliases and JSON Pointer output paths.
 - Inspect the complete unit-aware result: `canonical_result`, `normalized_inputs`,
   projected `values`, `units` and a per-call `audit`. Output projections retain
@@ -143,8 +143,8 @@ This release adds explicit unit handling and canonical unit declarations for
   the complete result envelope. `jopera info` displays input/output contracts.
 - Use canonical units for the physical operators in `helper`, `stat`, `cmb`,
   PDG constants and the `dmddxn` / `dmddxe` curves. The
-  [per-function reference](https://github.com/Pengxuan-Zhu-Phys/Jarvis-Books/blob/main/Docs/Jarvis-Operas/user-guide/builtin_units.md)
-  lists all declarations and examples.
+  [function catalog](https://pengxuan-zhu-phys.github.io/Jarvis-Docs/package/functions/)
+  lists the units of each function.
 
 ### Fixed
 
